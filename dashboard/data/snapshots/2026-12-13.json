@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:16:06",
+  "generated_at": "2026-12-13T15:55:17",
   "source_workbook": "社媒热点题材雷达_v1.xlsx",
   "scope": {
     "markets": [
@@ -765,11 +765,11 @@
       "channel_title": "Morgan Wallen - Topic",
       "published_at": "2026-12-12T00:53:19Z",
       "category_id": "10",
-      "view_count": "253394",
-      "like_count": "3450",
+      "view_count": "255080",
+      "like_count": "3473",
       "comment_count": "26",
       "url": "https://www.youtube.com/watch?v=AORkaRqBtn4",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -782,11 +782,11 @@
       "channel_title": "Fortnite",
       "published_at": "2026-12-12T14:00:22Z",
       "category_id": "20",
-      "view_count": "698006",
-      "like_count": "24442",
-      "comment_count": "1938",
+      "view_count": "710815",
+      "like_count": "24640",
+      "comment_count": "1954",
       "url": "https://www.youtube.com/watch?v=c-cwALLuNqs",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -799,11 +799,11 @@
       "channel_title": "Brawl Stars",
       "published_at": "2026-12-12T08:00:00Z",
       "category_id": "20",
-      "view_count": "16384899",
-      "like_count": "451715",
-      "comment_count": "13439",
+      "view_count": "16831538",
+      "like_count": "458497",
+      "comment_count": "13591",
       "url": "https://www.youtube.com/watch?v=BQmJMrhHOK0",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -816,11 +816,11 @@
       "channel_title": "Sean Rii - Topic",
       "published_at": "2026-12-03T10:03:33Z",
       "category_id": "10",
-      "view_count": "435264",
-      "like_count": "10474",
+      "view_count": "437020",
+      "like_count": "10490",
       "comment_count": "408",
       "url": "https://www.youtube.com/watch?v=qsupgsXpQg4",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -833,11 +833,11 @@
       "channel_title": "FilmSpot Trailer",
       "published_at": "2026-12-12T03:34:10Z",
       "category_id": "1",
-      "view_count": "340877",
-      "like_count": "2942",
-      "comment_count": "179",
+      "view_count": "354064",
+      "like_count": "3025",
+      "comment_count": "180",
       "url": "https://www.youtube.com/watch?v=LTIrANEsQWo",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -850,11 +850,11 @@
       "channel_title": "Any Austin",
       "published_at": "2026-12-12T18:30:01Z",
       "category_id": "20",
-      "view_count": "1552111",
-      "like_count": "49953",
-      "comment_count": "3460",
+      "view_count": "1634891",
+      "like_count": "51950",
+      "comment_count": "3532",
       "url": "https://www.youtube.com/watch?v=GC7B2ronOWE",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -867,11 +867,11 @@
       "channel_title": "Fuerza Regida - Topic",
       "published_at": "2026-12-12T00:53:19Z",
       "category_id": "10",
-      "view_count": "1936363",
-      "like_count": "19275",
+      "view_count": "1945383",
+      "like_count": "19338",
       "comment_count": "60",
       "url": "https://www.youtube.com/watch?v=cIXnslm1D9Y",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -884,11 +884,11 @@
       "channel_title": "Star Wars",
       "published_at": "2026-12-11T04:02:31Z",
       "category_id": "24",
-      "view_count": "2409512",
-      "like_count": "91055",
-      "comment_count": "5994",
+      "view_count": "2432661",
+      "like_count": "91547",
+      "comment_count": "6023",
       "url": "https://www.youtube.com/watch?v=NmhPnuzCcqk",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -901,11 +901,11 @@
       "channel_title": "Justice - Topic",
       "published_at": "2026-12-12T00:53:19Z",
       "category_id": "10",
-      "view_count": "987221",
-      "like_count": "13367",
-      "comment_count": "114",
+      "view_count": "1017915",
+      "like_count": "13827",
+      "comment_count": "116",
       "url": "https://www.youtube.com/watch?v=-Hi8eywg9cE",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -918,11 +918,11 @@
       "channel_title": "Fortnite",
       "published_at": "2026-12-12T14:00:22Z",
       "category_id": "20",
-      "view_count": "698006",
-      "like_count": "24442",
-      "comment_count": "1938",
+      "view_count": "710815",
+      "like_count": "24640",
+      "comment_count": "1954",
       "url": "https://www.youtube.com/watch?v=c-cwALLuNqs",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -935,11 +935,11 @@
       "channel_title": "MoreSidemen",
       "published_at": "2026-12-12T20:55:08Z",
       "category_id": "24",
-      "view_count": "1666327",
-      "like_count": "40548",
-      "comment_count": "1856",
+      "view_count": "1833923",
+      "like_count": "43150",
+      "comment_count": "1925",
       "url": "https://www.youtube.com/watch?v=9PbHCVmw7nE",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -952,11 +952,11 @@
       "channel_title": "AsakeVEVO",
       "published_at": "2026-12-13T10:00:15Z",
       "category_id": "10",
-      "view_count": "86478",
-      "like_count": "9961",
-      "comment_count": "754",
+      "view_count": "148632",
+      "like_count": "11869",
+      "comment_count": "829",
       "url": "https://www.youtube.com/watch?v=-vjrBqk-dNo",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -969,11 +969,11 @@
       "channel_title": "Dan Allen Gaming",
       "published_at": "2026-12-12T04:05:27Z",
       "category_id": "20",
-      "view_count": "507783",
-      "like_count": "3378",
-      "comment_count": "231",
+      "view_count": "520877",
+      "like_count": "3495",
+      "comment_count": "241",
       "url": "https://www.youtube.com/watch?v=XqwNKF504Hg",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -986,11 +986,11 @@
       "channel_title": "Any Austin",
       "published_at": "2026-12-12T18:30:01Z",
       "category_id": "20",
-      "view_count": "1552111",
-      "like_count": "49953",
-      "comment_count": "3460",
+      "view_count": "1634891",
+      "like_count": "51950",
+      "comment_count": "3532",
       "url": "https://www.youtube.com/watch?v=GC7B2ronOWE",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1003,11 +1003,11 @@
       "channel_title": "Brown Town Music",
       "published_at": "2026-12-12T03:34:16Z",
       "category_id": "10",
-      "view_count": "5791938",
-      "like_count": "114054",
-      "comment_count": "1792",
+      "view_count": "6046318",
+      "like_count": "115247",
+      "comment_count": "1805",
       "url": "https://www.youtube.com/watch?v=214_iL5BQrI",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1020,11 +1020,11 @@
       "channel_title": "Warhammer 40,000",
       "published_at": "2026-12-11T19:00:10Z",
       "category_id": "20",
-      "view_count": "2678341",
-      "like_count": "69682",
-      "comment_count": "2980",
+      "view_count": "2725724",
+      "like_count": "70449",
+      "comment_count": "3004",
       "url": "https://www.youtube.com/watch?v=AEGP8Vi6_k4",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1037,11 +1037,11 @@
       "channel_title": "Brown Town Music",
       "published_at": "2026-12-12T03:34:16Z",
       "category_id": "10",
-      "view_count": "5791938",
-      "like_count": "114054",
-      "comment_count": "1792",
+      "view_count": "6046318",
+      "like_count": "115247",
+      "comment_count": "1805",
       "url": "https://www.youtube.com/watch?v=214_iL5BQrI",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1054,11 +1054,11 @@
       "channel_title": "Fortnite",
       "published_at": "2026-12-12T14:00:22Z",
       "category_id": "20",
-      "view_count": "698006",
-      "like_count": "24442",
-      "comment_count": "1938",
+      "view_count": "710815",
+      "like_count": "24640",
+      "comment_count": "1954",
       "url": "https://www.youtube.com/watch?v=c-cwALLuNqs",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1071,11 +1071,11 @@
       "channel_title": "Brawl Stars",
       "published_at": "2026-12-12T08:00:00Z",
       "category_id": "20",
-      "view_count": "16384899",
-      "like_count": "451715",
-      "comment_count": "13439",
+      "view_count": "16831538",
+      "like_count": "458497",
+      "comment_count": "13591",
       "url": "https://www.youtube.com/watch?v=BQmJMrhHOK0",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1088,11 +1088,11 @@
       "channel_title": "Morgan Wallen - Topic",
       "published_at": "2026-12-12T00:53:19Z",
       "category_id": "10",
-      "view_count": "253394",
-      "like_count": "3450",
+      "view_count": "255080",
+      "like_count": "3473",
       "comment_count": "26",
       "url": "https://www.youtube.com/watch?v=AORkaRqBtn4",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1105,11 +1105,11 @@
       "channel_title": "IGN",
       "published_at": "2026-12-11T01:29:45Z",
       "category_id": "20",
-      "view_count": "7663107",
-      "like_count": "177708",
-      "comment_count": "12205",
+      "view_count": "7712829",
+      "like_count": "178334",
+      "comment_count": "12249",
       "url": "https://www.youtube.com/watch?v=-98iY1V__Dk",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1122,11 +1122,11 @@
       "channel_title": "Any Austin",
       "published_at": "2026-12-12T18:30:01Z",
       "category_id": "20",
-      "view_count": "1552111",
-      "like_count": "49953",
-      "comment_count": "3460",
+      "view_count": "1634891",
+      "like_count": "51950",
+      "comment_count": "3532",
       "url": "https://www.youtube.com/watch?v=GC7B2ronOWE",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1139,11 +1139,11 @@
       "channel_title": "Justice - Topic",
       "published_at": "2026-12-12T00:53:19Z",
       "category_id": "10",
-      "view_count": "987221",
-      "like_count": "13367",
-      "comment_count": "114",
+      "view_count": "1017915",
+      "like_count": "13827",
+      "comment_count": "116",
       "url": "https://www.youtube.com/watch?v=-Hi8eywg9cE",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1156,11 +1156,11 @@
       "channel_title": "Dan Allen Gaming",
       "published_at": "2026-12-12T04:05:27Z",
       "category_id": "20",
-      "view_count": "507783",
-      "like_count": "3378",
-      "comment_count": "231",
+      "view_count": "520877",
+      "like_count": "3495",
+      "comment_count": "241",
       "url": "https://www.youtube.com/watch?v=XqwNKF504Hg",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1173,11 +1173,11 @@
       "channel_title": "Brown Town Music",
       "published_at": "2026-12-12T03:34:16Z",
       "category_id": "10",
-      "view_count": "5791938",
-      "like_count": "114054",
-      "comment_count": "1792",
+      "view_count": "6046318",
+      "like_count": "115247",
+      "comment_count": "1805",
       "url": "https://www.youtube.com/watch?v=214_iL5BQrI",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1190,11 +1190,11 @@
       "channel_title": "IGN",
       "published_at": "2026-12-11T01:29:45Z",
       "category_id": "20",
-      "view_count": "7663107",
-      "like_count": "177708",
-      "comment_count": "12205",
+      "view_count": "7712829",
+      "like_count": "178334",
+      "comment_count": "12249",
       "url": "https://www.youtube.com/watch?v=-98iY1V__Dk",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1207,11 +1207,11 @@
       "channel_title": "MoreSidemen",
       "published_at": "2026-12-12T20:55:08Z",
       "category_id": "24",
-      "view_count": "1666327",
-      "like_count": "40548",
-      "comment_count": "1856",
+      "view_count": "1833923",
+      "like_count": "43150",
+      "comment_count": "1925",
       "url": "https://www.youtube.com/watch?v=9PbHCVmw7nE",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1224,11 +1224,11 @@
       "channel_title": "Navaan Sandhu",
       "published_at": "2026-12-11T05:41:26Z",
       "category_id": "10",
-      "view_count": "6606057",
-      "like_count": "122426",
-      "comment_count": "3412",
+      "view_count": "7055355",
+      "like_count": "128122",
+      "comment_count": "3432",
       "url": "https://www.youtube.com/watch?v=4ZZ5oRgF5qw",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1241,11 +1241,11 @@
       "channel_title": "Bhansali Music",
       "published_at": "2026-12-10T07:30:05Z",
       "category_id": "1",
-      "view_count": "121126824",
-      "like_count": "241317",
-      "comment_count": "31146",
+      "view_count": "121233057",
+      "like_count": "242168",
+      "comment_count": "31217",
       "url": "https://www.youtube.com/watch?v=Tu2Akm0mWTM",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1258,11 +1258,11 @@
       "channel_title": "Spoke",
       "published_at": "2026-12-11T18:15:49Z",
       "category_id": "20",
-      "view_count": "6174451",
-      "like_count": "145429",
-      "comment_count": "37139",
+      "view_count": "6299930",
+      "like_count": "146391",
+      "comment_count": "37370",
       "url": "https://www.youtube.com/watch?v=FZcTjE_PdBU",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1275,11 +1275,11 @@
       "channel_title": "Justice - Topic",
       "published_at": "2026-12-12T00:53:19Z",
       "category_id": "10",
-      "view_count": "987221",
-      "like_count": "13367",
-      "comment_count": "114",
+      "view_count": "1017915",
+      "like_count": "13827",
+      "comment_count": "116",
       "url": "https://www.youtube.com/watch?v=-Hi8eywg9cE",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     },
     {
@@ -1292,11 +1292,11 @@
       "channel_title": "Star Wars",
       "published_at": "2026-12-11T04:02:31Z",
       "category_id": "24",
-      "view_count": "2409512",
-      "like_count": "91055",
-      "comment_count": "5994",
+      "view_count": "2432661",
+      "like_count": "91547",
+      "comment_count": "6023",
       "url": "https://www.youtube.com/watch?v=NmhPnuzCcqk",
-      "captured_at": "2026-12-13T14:16:06",
+      "captured_at": "2026-12-13T15:55:17",
       "evidence_level": "A"
     }
   ],
@@ -1315,7 +1315,7 @@
       "AU"
     ],
     "error": "",
-    "captured_at": "2026-12-13T14:16:06"
+    "captured_at": "2026-12-13T15:55:17"
   },
   "youtube_comment_status": {
     "enabled": true,
@@ -1325,10 +1325,10 @@
       "microdrama romance"
     ],
     "videos_checked": 8,
-    "comments_scanned": 47,
+    "comments_scanned": 39,
     "matched_comments": 1,
     "error": "",
-    "captured_at": "2026-12-13T14:16:06"
+    "captured_at": "2026-12-13T15:55:17"
   },
   "ai_animation_topics": [
     {
