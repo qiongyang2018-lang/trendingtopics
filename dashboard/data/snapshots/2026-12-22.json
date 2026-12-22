@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:25:32",
+  "generated_at": "2026-12-22T08:49:27",
   "source_workbook": "社媒热点题材雷达_v1.xlsx",
   "scope": {
     "markets": [
@@ -765,11 +765,11 @@
       "channel_title": "Sean Rii",
       "published_at": "2026-12-11T07:00:11Z",
       "category_id": "10",
-      "view_count": "444082",
-      "like_count": "7589",
+      "view_count": "446936",
+      "like_count": "7603",
       "comment_count": "283",
       "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -782,11 +782,11 @@
       "channel_title": "HBO Max",
       "published_at": "2026-12-21T16:00:45Z",
       "category_id": "24",
-      "view_count": "1084501",
-      "like_count": "18354",
-      "comment_count": "811",
+      "view_count": "1133801",
+      "like_count": "18780",
+      "comment_count": "820",
       "url": "https://www.youtube.com/watch?v=uGHNo4WRhe8",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -799,11 +799,11 @@
       "channel_title": "Gamer Robot",
       "published_at": "2026-12-22T03:00:09Z",
       "category_id": "20",
-      "view_count": "1829672",
-      "like_count": "111686",
-      "comment_count": "27284",
+      "view_count": "2286638",
+      "like_count": "125116",
+      "comment_count": "29965",
       "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -816,11 +816,11 @@
       "channel_title": "CLAVE ESPECIAL",
       "published_at": "2026-12-22T00:31:24Z",
       "category_id": "10",
-      "view_count": "137576",
-      "like_count": "11689",
-      "comment_count": "570",
+      "view_count": "159412",
+      "like_count": "12005",
+      "comment_count": "576",
       "url": "https://www.youtube.com/watch?v=aS5KnnQosKY",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -833,11 +833,11 @@
       "channel_title": "Universal Pictures",
       "published_at": "2026-12-21T16:00:21Z",
       "category_id": "24",
-      "view_count": "3697931",
-      "like_count": "11853",
-      "comment_count": "729",
+      "view_count": "3903220",
+      "like_count": "12304",
+      "comment_count": "749",
       "url": "https://www.youtube.com/watch?v=G13U9iQGa0g",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -850,11 +850,11 @@
       "channel_title": "Markiplier",
       "published_at": "2026-12-21T17:17:31Z",
       "category_id": "20",
-      "view_count": "1499722",
-      "like_count": "47914",
-      "comment_count": "1628",
+      "view_count": "1613566",
+      "like_count": "49830",
+      "comment_count": "1655",
       "url": "https://www.youtube.com/watch?v=uep8xgT60ks",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -862,16 +862,16 @@
       "source_platform": "YouTube Trending",
       "country_region": "US",
       "rank": 7,
-      "video_id": "BgRCCoRifpc",
-      "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-      "channel_title": "Christmas Winter Melodies",
-      "published_at": "2026-12-20T12:01:33Z",
-      "category_id": "22",
-      "view_count": "839164",
-      "like_count": "1510",
-      "comment_count": "31",
-      "url": "https://www.youtube.com/watch?v=BgRCCoRifpc",
-      "captured_at": "2026-12-22T07:25:32",
+      "video_id": "xsCAhKsOoCY",
+      "title": "SIETE",
+      "channel_title": "Clave Especial - Topic",
+      "published_at": "2026-12-22T01:02:33Z",
+      "category_id": "10",
+      "view_count": "69557",
+      "like_count": "2560",
+      "comment_count": "0",
+      "url": "https://www.youtube.com/watch?v=xsCAhKsOoCY",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -884,11 +884,11 @@
       "channel_title": "Warhammer 40,000",
       "published_at": "2026-12-21T16:00:24Z",
       "category_id": "20",
-      "view_count": "605780",
-      "like_count": "18987",
-      "comment_count": "1422",
+      "view_count": "631287",
+      "like_count": "19543",
+      "comment_count": "1464",
       "url": "https://www.youtube.com/watch?v=RTcyIIk0swU",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -901,11 +901,11 @@
       "channel_title": "StepsOfficial",
       "published_at": "2026-12-20T23:51:27Z",
       "category_id": "24",
-      "view_count": "175544",
-      "like_count": "2163",
-      "comment_count": "201",
+      "view_count": "178727",
+      "like_count": "2200",
+      "comment_count": "203",
       "url": "https://www.youtube.com/watch?v=egHTo5lNBBA",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -918,11 +918,11 @@
       "channel_title": "HBO Max",
       "published_at": "2026-12-21T16:00:45Z",
       "category_id": "24",
-      "view_count": "1084501",
-      "like_count": "18354",
-      "comment_count": "811",
+      "view_count": "1133801",
+      "like_count": "18780",
+      "comment_count": "820",
       "url": "https://www.youtube.com/watch?v=uGHNo4WRhe8",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -935,11 +935,11 @@
       "channel_title": "Dream",
       "published_at": "2026-12-21T17:30:08Z",
       "category_id": "20",
-      "view_count": "2492968",
-      "like_count": "111533",
-      "comment_count": "5018",
+      "view_count": "2720303",
+      "like_count": "119302",
+      "comment_count": "5265",
       "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -952,11 +952,11 @@
       "channel_title": "T-Series Telugu",
       "published_at": "2026-12-21T15:13:00Z",
       "category_id": "10",
-      "view_count": "2329898",
-      "like_count": "80153",
-      "comment_count": "3503",
+      "view_count": "2565022",
+      "like_count": "84054",
+      "comment_count": "3651",
       "url": "https://www.youtube.com/watch?v=7klpDMuJxig",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -964,16 +964,16 @@
       "source_platform": "YouTube Trending",
       "country_region": "UK",
       "rank": 5,
-      "video_id": "G13U9iQGa0g",
-      "title": "The Exorcist: Martyrs | Official Trailer 2",
-      "channel_title": "Universal Pictures",
-      "published_at": "2026-12-21T16:00:21Z",
-      "category_id": "24",
-      "view_count": "3697936",
-      "like_count": "11853",
-      "comment_count": "729",
-      "url": "https://www.youtube.com/watch?v=G13U9iQGa0g",
-      "captured_at": "2026-12-22T07:25:32",
+      "video_id": "RTcyIIk0swU",
+      "title": "Dirge of Morkai | Christmas Vignette | Warhammer 40,000",
+      "channel_title": "Warhammer 40,000",
+      "published_at": "2026-12-21T16:00:24Z",
+      "category_id": "20",
+      "view_count": "631287",
+      "like_count": "19543",
+      "comment_count": "1464",
+      "url": "https://www.youtube.com/watch?v=RTcyIIk0swU",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -986,11 +986,11 @@
       "channel_title": "SMii7Yplus",
       "published_at": "2026-12-21T20:13:08Z",
       "category_id": "20",
-      "view_count": "1093208",
-      "like_count": "37336",
-      "comment_count": "1063",
+      "view_count": "1179701",
+      "like_count": "39141",
+      "comment_count": "1086",
       "url": "https://www.youtube.com/watch?v=pKlY_JDgviI",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1003,11 +1003,11 @@
       "channel_title": "Jesus Christ Superstar",
       "published_at": "2026-12-21T11:45:55Z",
       "category_id": "1",
-      "view_count": "12834",
-      "like_count": "211",
+      "view_count": "13535",
+      "like_count": "224",
       "comment_count": "0",
       "url": "https://www.youtube.com/watch?v=siM_h50BbTA",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1015,16 +1015,16 @@
       "source_platform": "YouTube Trending",
       "country_region": "UK",
       "rank": 8,
-      "video_id": "RTcyIIk0swU",
-      "title": "Dirge of Morkai | Christmas Vignette | Warhammer 40,000",
-      "channel_title": "Warhammer 40,000",
-      "published_at": "2026-12-21T16:00:24Z",
-      "category_id": "20",
-      "view_count": "605780",
-      "like_count": "18987",
-      "comment_count": "1422",
-      "url": "https://www.youtube.com/watch?v=RTcyIIk0swU",
-      "captured_at": "2026-12-22T07:25:32",
+      "video_id": "G13U9iQGa0g",
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "channel_title": "Universal Pictures",
+      "published_at": "2026-12-21T16:00:21Z",
+      "category_id": "24",
+      "view_count": "3903220",
+      "like_count": "12304",
+      "comment_count": "749",
+      "url": "https://www.youtube.com/watch?v=G13U9iQGa0g",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1037,11 +1037,11 @@
       "channel_title": "a.s. kullar - Topic",
       "published_at": "2026-12-21T07:24:01Z",
       "category_id": "10",
-      "view_count": "44964",
-      "like_count": "441",
+      "view_count": "50055",
+      "like_count": "478",
       "comment_count": "0",
       "url": "https://www.youtube.com/watch?v=Tc4O5LCS1z4",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1054,11 +1054,11 @@
       "channel_title": "HBO Max",
       "published_at": "2026-12-21T16:00:45Z",
       "category_id": "24",
-      "view_count": "1084501",
-      "like_count": "18354",
-      "comment_count": "811",
+      "view_count": "1133801",
+      "like_count": "18780",
+      "comment_count": "820",
       "url": "https://www.youtube.com/watch?v=uGHNo4WRhe8",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1071,11 +1071,11 @@
       "channel_title": "Gamer Robot",
       "published_at": "2026-12-22T03:00:09Z",
       "category_id": "20",
-      "view_count": "1829672",
-      "like_count": "111686",
-      "comment_count": "27284",
+      "view_count": "2286638",
+      "like_count": "125116",
+      "comment_count": "29965",
       "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1088,11 +1088,11 @@
       "channel_title": "Garry Sandhu",
       "published_at": "2026-12-21T08:32:17Z",
       "category_id": "10",
-      "view_count": "440050",
-      "like_count": "8169",
-      "comment_count": "339",
+      "view_count": "470047",
+      "like_count": "8677",
+      "comment_count": "350",
       "url": "https://www.youtube.com/watch?v=hhiOpJED_Uc",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1105,11 +1105,11 @@
       "channel_title": "Universal Pictures",
       "published_at": "2026-12-21T16:00:21Z",
       "category_id": "24",
-      "view_count": "3697936",
-      "like_count": "11853",
-      "comment_count": "729",
+      "view_count": "3903220",
+      "like_count": "12304",
+      "comment_count": "749",
       "url": "https://www.youtube.com/watch?v=G13U9iQGa0g",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1122,11 +1122,11 @@
       "channel_title": "Dream",
       "published_at": "2026-12-21T17:30:08Z",
       "category_id": "20",
-      "view_count": "2492968",
-      "like_count": "111533",
-      "comment_count": "5018",
+      "view_count": "2720303",
+      "like_count": "119302",
+      "comment_count": "5265",
       "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1139,11 +1139,11 @@
       "channel_title": "Christmas Winter Melodies",
       "published_at": "2026-12-20T12:01:33Z",
       "category_id": "22",
-      "view_count": "839164",
-      "like_count": "1510",
-      "comment_count": "31",
+      "view_count": "849778",
+      "like_count": "1531",
+      "comment_count": "32",
       "url": "https://www.youtube.com/watch?v=BgRCCoRifpc",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1156,11 +1156,11 @@
       "channel_title": "Warhammer 40,000",
       "published_at": "2026-12-21T16:00:24Z",
       "category_id": "20",
-      "view_count": "605780",
-      "like_count": "18987",
-      "comment_count": "1422",
+      "view_count": "631287",
+      "like_count": "19543",
+      "comment_count": "1464",
       "url": "https://www.youtube.com/watch?v=RTcyIIk0swU",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1173,11 +1173,11 @@
       "channel_title": "Josh Fawaz - Topic",
       "published_at": "2026-12-21T11:43:06Z",
       "category_id": "10",
-      "view_count": "59346",
-      "like_count": "1222",
-      "comment_count": "15",
+      "view_count": "65629",
+      "like_count": "1269",
+      "comment_count": "17",
       "url": "https://www.youtube.com/watch?v=6FiPMHKnoFI",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1190,11 +1190,11 @@
       "channel_title": "HBO Max",
       "published_at": "2026-12-21T16:00:45Z",
       "category_id": "24",
-      "view_count": "1084501",
-      "like_count": "18354",
-      "comment_count": "811",
+      "view_count": "1133801",
+      "like_count": "18780",
+      "comment_count": "820",
       "url": "https://www.youtube.com/watch?v=uGHNo4WRhe8",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1207,11 +1207,11 @@
       "channel_title": "Dream",
       "published_at": "2026-12-21T17:30:08Z",
       "category_id": "20",
-      "view_count": "2492968",
-      "like_count": "111533",
-      "comment_count": "5018",
+      "view_count": "2720303",
+      "like_count": "119302",
+      "comment_count": "5265",
       "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1224,11 +1224,11 @@
       "channel_title": "SagaHits",
       "published_at": "2026-12-19T11:30:09Z",
       "category_id": "10",
-      "view_count": "3065072",
-      "like_count": "249569",
-      "comment_count": "38421",
+      "view_count": "3099443",
+      "like_count": "250638",
+      "comment_count": "38553",
       "url": "https://www.youtube.com/watch?v=Dog4cKZ-EXc",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1241,11 +1241,11 @@
       "channel_title": "MAPPA CHANNEL",
       "published_at": "2026-12-20T03:29:35Z",
       "category_id": "1",
-      "view_count": "9327127",
-      "like_count": "269518",
-      "comment_count": "8046",
+      "view_count": "9445840",
+      "like_count": "270999",
+      "comment_count": "8075",
       "url": "https://www.youtube.com/watch?v=FN42T38Ok4k",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1258,11 +1258,11 @@
       "channel_title": "Parrot",
       "published_at": "2026-12-18T20:59:59Z",
       "category_id": "20",
-      "view_count": "10769799",
-      "like_count": "226939",
-      "comment_count": "66683",
+      "view_count": "10820257",
+      "like_count": "227341",
+      "comment_count": "66781",
       "url": "https://www.youtube.com/watch?v=y8ZDtmZK56M",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1275,11 +1275,11 @@
       "channel_title": "Christmas Songs and Carols - Love to Sing",
       "published_at": "2026-12-18T13:45:34Z",
       "category_id": "10",
-      "view_count": "1713108",
-      "like_count": "4131",
+      "view_count": "1715247",
+      "like_count": "4136",
       "comment_count": "155",
       "url": "https://www.youtube.com/watch?v=Gn87IQvlQ6Y",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     },
     {
@@ -1292,11 +1292,11 @@
       "channel_title": "Mighty Car Mods",
       "published_at": "2026-12-21T05:22:18Z",
       "category_id": "2",
-      "view_count": "87712",
-      "like_count": "3912",
-      "comment_count": "199",
+      "view_count": "88918",
+      "like_count": "3955",
+      "comment_count": "200",
       "url": "https://www.youtube.com/watch?v=NUCnWEDk7Xk",
-      "captured_at": "2026-12-22T07:25:32",
+      "captured_at": "2026-12-22T08:49:27",
       "evidence_level": "A"
     }
   ],
@@ -1315,7 +1315,7 @@
       "AU"
     ],
     "error": "",
-    "captured_at": "2026-12-22T07:25:32"
+    "captured_at": "2026-12-22T08:49:27"
   },
   "youtube_comment_status": {
     "enabled": true,
@@ -1325,10 +1325,10 @@
       "microdrama romance"
     ],
     "videos_checked": 8,
-    "comments_scanned": 67,
-    "matched_comments": 5,
+    "comments_scanned": 59,
+    "matched_comments": 4,
     "error": "",
-    "captured_at": "2026-12-22T07:25:32"
+    "captured_at": "2026-12-22T08:49:27"
   },
   "ai_animation_topics": [
     {
@@ -1732,18 +1732,6 @@
   ],
   "comment_pain_points": [
     {
-      "pain_point": "YouTube观众对出轨复仇仍有强情绪",
-      "frequent_expression": "cheater / revenge / expose him / karma · matched 1 public comments across 1 videos",
-      "source_platform": "YouTube public comments",
-      "emotion": "anger, anticipation",
-      "mapped_drama_angle": "情感背叛 / 证据反杀 / 公开打脸",
-      "recommended_handling": "保留出轨证据、公开打脸和财产反转，但增加职业身份或家庭秘密做差异化。",
-      "evidence_level": "C",
-      "source_url": "https://www.youtube.com/results?search_query=ReelShort+short+drama",
-      "risk_notes": "同质化高，不能只依赖背叛设定。 已匿名聚合，不保留用户名或单条评论原文。",
-      "audience_segment": "女频"
-    },
-    {
       "pain_point": "YouTube观众讨厌付费后剧情拖水",
       "frequent_expression": "too many episodes / filler / where is the ending / paid but dragged · matched 1 public comments across 1 videos",
       "source_platform": "YouTube public comments",
@@ -1802,6 +1790,18 @@
       "source_url": "https://www.reddit.com/search/?q=weak%20female%20lead%20microdrama",
       "risk_notes": "避免把女性成长简化成单纯羞辱前任，需补足主动目标。",
       "audience_segment": "混合/待验证"
+    },
+    {
+      "pain_point": "出轨复仇题材爽但同质化",
+      "frequent_expression": "Cheating revenge is addictive but predictable",
+      "source_platform": "TikTok / Reddit",
+      "emotion": "anger, anticipation",
+      "mapped_drama_angle": "情感背叛 / 复仇爽感 / 证据反杀",
+      "recommended_handling": "保留出轨证据、公开打脸、财产反转，但增加职业身份或家庭秘密差异化。",
+      "evidence_level": "B",
+      "source_url": "https://www.reddit.com/search/?q=cheating%20revenge%20storytime",
+      "risk_notes": "不能只堆羞辱，需要让女主有清晰收益和成长。",
+      "audience_segment": "女频"
     },
     {
       "pain_point": "熟龄女性二次恋爱供给少",
